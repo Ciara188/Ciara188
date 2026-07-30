@@ -24,3 +24,37 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ciara188&show_icons=true&locale=en" alt="ciara" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ciara188&" alt="ciara" /></p>
+
+<h3 align="left">Proyectos:</h3>
+Tienda de postres (https://github.com/Ciara188/ecommerce)
+-Proyectos sobre una tienda de postres <br>
+Web se series de tv (https://github.com/Ciara188/tvSeries)
+-Web para buscar series de tv <br>
+Proyecto sobre typescript (https://github.com/Ciara188/typrescript-edad)
+-Ejercicio de typescript <br>
+Proyecto que incluye accesibilidad (https://github.com/Ciara188/accesibilidad)
+-Proyecto de accesibilidad <br>
+Chatbot básico (https://github.com/Ciara188/chatbot)
+-Chatbot básico con JS <br>
+Proyecto sobre una biblioteca de música (https://github.com/Ciara188/biblioteca-musica)
+-Biblioteca de música con react <br>
+Proyecto sobre una biblioteca de música (https://github.com/Ciara188/Biblioteca-musica-v2)
+-Biblioteca de música con React <br>
+Proyecto sobre una biblioteca de música (https://github.com/Ciara188/Biblioteca-musical-con-estilos)
+-Biblioteca musical con styled-components <br>
+Proyecto con Spring (https://github.com/Ciara188/practica-61)
+-Practica 61 de Spring <br>
+Proyecto con conexión a una bd (https://github.com/Ciara188/modulo59)
+-Conexión a bd e interacción con esta<br>
+Proyecto de una landingpage (https://github.com/Ciara188/landingpage)
+-Landingpage de un sitio de tecnología<br>
+Proyecto de una landingpage (https://github.com/Ciara188/landingpageSEO)
+-Landingpage de un sitio de accesorios para computadora con SEO<br>
+Proyecto de una biblioteca de música (https://github.com/Ciara188/Biblioteca-de-musica-)
+-Biblioteca de musica con uso de api<br>
+Proyecto con persistencia (https://github.com/Ciara188/modulo60)
+-Proyecto de persistencia<br>
+Proyecto de documentación (https://github.com/Ciara188/java-practica-git)
+-Practica para hacer documentación en GIT<br>
+Proyecto de inicio en github (https://github.com/Ciara188/repositorio-ebac-ciara)
+-Primer repositorio para uso de Bootstrap<br>
